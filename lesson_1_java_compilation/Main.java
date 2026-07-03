@@ -1,3 +1,5 @@
+package lesson_1_java_compilation;
+
 import java.util.ArrayList;
 import java.util.List;
 
